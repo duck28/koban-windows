@@ -17,7 +17,7 @@ pub const KOBAN_V2_WINHELLO_HKDF_INFO: &[u8] = b"koban/v2/windows-hello-kek";
 
 pub fn random_bytes<const N: usize>() -> Result<[u8; N], String> {
     let mut buf = [0u8; N];
-    getrandom::getrandom(&mut buf).map_err(|e| format!("RNG error: {}", e))?;
+    getrandom::fill(&mut buf).map_err(|e| format!("RNG error: {}", e))?;
     Ok(buf)
 }
 
