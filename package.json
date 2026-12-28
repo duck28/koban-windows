@@ -14,7 +14,7 @@
   "dependencies": {
     "@tauri-apps/api": "^2",
     "@tauri-apps/plugin-opener": "^2",
-    "lucide-react": "^1.93.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "xlsx": "file:vendor/xlsx-0.20.3.tgz"
@@ -26,7 +26,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "tailwindcss": "^4.3.5",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "vite": "^8.4.4"
   }
 }
